@@ -1,7 +1,8 @@
 # Natural Resource Common Permitting Data Specifications
 
-[![lifecycle:Maturing](https://img.shields.io/badge/Lifecycle-Maturing-007EC6)](https://github.com/bcgov/repomountie/blob/master/doc/lifecycle-badges.md)
-[![Contributions:Welcome](https://img.shields.io/badge/contributions-Welcome-green)](https://github.com/bcgov/nr-permitting-data-spec/issues)
+[![lifecycle:maturing](https://img.shields.io/badge/Lifecycle-Maturing-007EC6)](https://github.com/bcgov/repomountie/blob/master/doc/lifecycle-badges.md)
+[![Contributions:Welcome](https://img.shields.io/badge/Contributions-Welcome-green)](https://github.com/bcgov/nr-permitting-data-spec/issues)
+![Data:Schema](https://img.shields.io/badge/Data-Schema-aqua)
 
 ## Description
 This repository contains common schemas related to permitting in the Natural Resources and includes other artifacts developed for permitting modernization initiative. Leveraging common schemas will enable consistency, cross sector governance, identify patterns and opportunities and allow reporting and analytics to feed into decision making.
