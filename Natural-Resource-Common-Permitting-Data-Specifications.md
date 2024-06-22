@@ -25,7 +25,7 @@ The common specifications are to
 | --- | --- | --- | --- |
 | Common Specification | The core permitting content, structure, data types, and expected enums that are consistent across all permitting datasets. | [json](mvd.schema.json)| [doc](mvd.md) | 
 | Housing Specification | The housing specific schema elements that extend the core schema. | [json](housing-permit-schema.json)| |
-| Metadata Specification |The metadata elements required and captured while discovering and onboarding into a integrated dataset. |[json](discovery.schema.json) |[doc](discovery.md)  |
+| Metadata Specification |The metadata elements required and captured while discovering and onboarding into an integrated dataset. |[json](discovery.schema.json) |[doc](discovery.md)  |
 
 ## Scripts
 
@@ -44,5 +44,5 @@ The common specifications are to
 
 ### Forms and designing
 
-Along with the data specification will be the form presentation to enable a common look and feel
+Along with the data specification will be the form presentation to enable a common look and feel.
 
