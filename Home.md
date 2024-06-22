@@ -1,4 +1,5 @@
 # Natural Resource Common Permitting Data Specifications
+
  
 ## Description
 This repository contains common schemas related to permitting in the Natural Resources and includes other artifacts developed for permitting modernization initiative. Leveraging common schemas will enable consistency, cross sector governance, identify patterns and opportunities and allow reporting and analytics to feed into decision making.
