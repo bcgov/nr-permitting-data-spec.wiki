@@ -19,7 +19,7 @@ The common specifications are to
 
 # Overview
 
-## Schemas published 
+## Schemas
 
 | Subject | Description |JSON| DOC| 
 | --- | --- | --- | --- |
