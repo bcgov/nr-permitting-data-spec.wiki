@@ -35,15 +35,15 @@ The common specifications are to
 | Validation | This package takes a JSON document and validates it against an expected schema structure as defined in a JSON Schema definition file. |[readme](https://github.com/bcgov/nr-permitting-data-spec/blob/630b56ce631adf02dc819ec54bd710cc1e57276e/tools/schemas/validation/README.md) |
 | Auto-generation of docs | This package converts JSON Schema definition files into markdown files. | [readme](https://github.com/bcgov/nr-permitting-data-spec/blob/630b56ce631adf02dc819ec54bd710cc1e57276e/tools/autogen/docs/README.md) |
 
-### Future
+## Future
 
-#### Schemas
+### Schemas
 * client/proponent
 * status, states and process tracking
 * activity bundling
 * other permitting initiatives
 
-#### Design
+### Design
 
 Along with the data specification will be the form presentation to enable a common look and feel.
 
