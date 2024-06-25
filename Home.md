@@ -13,9 +13,9 @@ The common specifications are to
 
 * create cross sector data governance
 * feed intelligence to the sector
-> * moving towards harmonized statuses 
-> * activity-based permit bundling
-> * and application process tracking
+* moving towards harmonized statuses 
+* activity-based permit bundling
+* and application process tracking
 * enable consistent collection of data and metadata
 * leverage for an integrated data schema for reporting and analytics
 * identify opportunities on data quality, data visualizations, and gaps
