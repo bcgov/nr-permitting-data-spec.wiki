@@ -5,7 +5,13 @@
 ![Data:Schema](https://img.shields.io/badge/Data-Schema-aqua)
 
 ## Description
-This repository contains common schemas related to permitting in the Natural Resources and includes other artifacts developed for permitting modernization initiative. Leveraging common schemas will enable consistency, cross sector governance, identify patterns and opportunities and allow reporting and analytics to feed into decision making.
+This repository contains common schemas related to permitting in the Natural Resources Sector. 
+
+The intent of these are to standardize the way permitting in the Natural Resource Sector is described as data to enable quality and interoperability.
+
+Hosting these will enable and ensure version history will be maintained.
+
+These will be reviewed as required with the related data managers and permitting teams.
 
 ## Purpose
 
@@ -28,26 +34,27 @@ The common specifications are to
 
 | Subject | Description |JSON| DOC| 
 | --- | --- | --- | --- |
-| Common Specification | The core permitting content, structure, data types, and expected enums that are consistent across all permitting datasets. | [json](mvd.schema.json)| [doc](mvd.md) | 
-| Housing Specification | The housing specific schema elements that extend the core schema. | [json](housing-permit-schema.json)| |
-| Metadata Specification |The metadata elements required and captured while discovering and onboarding into an integrated dataset. |[json](discovery.schema.json) |[doc](discovery.md)  |
+| Common Specification | The core permitting content, structure, data types, and expected enums that are consistent across all permitting datasets. | [json](core-permit-schema.json)| [doc](core-permit-schema.md
+) | 
+| Housing Specification | The housing specific schema elements that extend the core schema. | [json](housing-permit-schema.json)| [doc](housing-permit-schema.md)|
+| Metadata Specification |The metadata elements required and captured while discovering and onboarding into an integrated dataset. |[json](metadata-discovery-schema.json) |[doc](metadata-discovery-schema.md)  |
 
 ### Scripts
 
 | Subject | Description |Readme|
 | --- | --- | --- |
-| Validation | This package takes a JSON document and validates it against an expected schema structure as defined in a JSON Schema definition file. |[readme](https://github.com/bcgov/nr-permitting-data-spec/blob/630b56ce631adf02dc819ec54bd710cc1e57276e/tools/schemas/validation/README.md) |
-| Auto-generation of docs | This package converts JSON Schema definition files into markdown files. | [readme](https://github.com/bcgov/nr-permitting-data-spec/blob/630b56ce631adf02dc819ec54bd710cc1e57276e/tools/autogen/docs/README.md) |
+| Validation | This package takes a JSON document and validates it against an expected schema structure as defined in a JSON schema definition file. |[readme](https://github.com/bcgov/nr-permitting-data-spec/blob/630b56ce631adf02dc819ec54bd710cc1e57276e/tools/schemas/validation/README.md) |
+| Auto-generation of docs | This package converts JSON schema definition files into markdown files. | [readme](https://github.com/bcgov/nr-permitting-data-spec/blob/630b56ce631adf02dc819ec54bd710cc1e57276e/tools/autogen/docs/README.md) |
 
 ## Future
 
 ### Schemas
 * client/proponent
-* status, states and process tracking
+* status and states for process tracking
 * activity bundling
 * other permitting initiatives
 
 ### Design
 
-Along with the data specification will be the form presentation to enable a common look and feel.
+Along with the data specification will be the design presentation to enable a common look and feel.
 
