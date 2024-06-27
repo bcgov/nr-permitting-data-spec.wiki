@@ -50,9 +50,9 @@ The common specifications are to
 
 ### Schemas
 * status and state registries 
-** To enable the mapping of source values to a standardized list
+    * To enable the mapping of source values to a standardized list
 * activity bundling
-** To enable identifying what permits are applicable to an activity on the landbase, e.g., housing, mining, connectivity.
+    * To enable identifying what permits are applicable to an activity on the landbase, e.g., housing, mining, connectivity.
 * client/proponent
 * other permitting initiatives
 
