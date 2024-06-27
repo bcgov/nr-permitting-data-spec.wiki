@@ -34,9 +34,10 @@ The common specifications are to
 
 | Subject | Description |JSON| DOC| 
 | --- | --- | --- | --- |
-| Common Specification | The core permitting content, structure, data types, and expected enums that are consistent across all permitting datasets. | [json](core-permit-schema.json)| [doc](core-permit-schema.md) | 
+| Core Specification | The core permitting content, structure, data types, and expected enums that are consistent across all permitting datasets. | [json](core-permit-schema.json)| [doc](core-permit-schema.md) | 
 | Housing Specification | The housing specific schema elements that extend the core schema. | [json](housing-permit-schema.json)| [doc](housing-permit-schema.md)|
 | Metadata Specification |The metadata elements required and captured while discovering and onboarding into an integrated dataset. |[json](metadata-discovery-schema.json) |[doc](metadata-discovery-schema.md)  |
+| Permit Name Registry Specification |This spec is to enable the registry of permit names from source systems/information to be used as enums in the core Core Specification. |[json](permit-name-registry-schema.json) |[doc](permit-name-registry-schema.md)  |
 
 ### Scripts
 
@@ -48,9 +49,11 @@ The common specifications are to
 ## Future
 
 ### Schemas
-* client/proponent
-* status and states for process tracking
+* status and state registries 
+** To enable the mapping of source values to a standardized list
 * activity bundling
+** To enable identifying what permits are applicable to an activity on the landbase, e.g., housing, mining, connectivity.
+* client/proponent
 * other permitting initiatives
 
 ### Design
