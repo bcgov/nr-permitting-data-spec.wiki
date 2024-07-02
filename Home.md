@@ -48,6 +48,9 @@ The common specifications are to
 
 ## Future
 
+* Complete data dictionaries
+* Finalize status and states terms
+
 ### Schemas
 * status and state registries 
     * To enable the mapping of source values to a standardized list
