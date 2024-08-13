@@ -1,6 +1,6 @@
 # Natural Resource Common Permitting Data Specifications
 
-[![lifecycle:maturing](https://img.shields.io/badge/Lifecycle-Maturing-007EC6)](https://github.com/bcgov/repomountie/blob/master/doc/lifecycle-badges.md)
+[![Lifecycle:Experimental](https://img.shields.io/badge/Lifecycle-Experimental-339999)](https://github.com/bcgov/repomountie/blob/master/doc/lifecycle-badges.md)
 [![Contributions:Welcome](https://img.shields.io/badge/Contributions-Welcome-green)](https://github.com/bcgov/nr-permitting-data-spec/issues)
 ![Data:Schema](https://img.shields.io/badge/Data-Schema-aqua)
 
