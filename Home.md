@@ -48,8 +48,7 @@ The common specifications are to
 
 ## Future
 
-* Complete data dictionaries
-* Finalize status and states terms
+* Define data types
 
 ### Schemas
 * status and state registries 
@@ -58,8 +57,4 @@ The common specifications are to
     * To enable identifying what permits are applicable to an activity on the landbase, e.g., housing, mining, connectivity.
 * client/proponent
 * other permitting initiatives
-
-### Design
-
-Along with the data specification will be the design presentation to enable a common look and feel.
 
